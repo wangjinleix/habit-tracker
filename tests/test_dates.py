@@ -12,8 +12,6 @@ def test_跨月连续不中断():
     """验收 5.4：2/27、2/28、3/1 应算连续。"""
     assert is_consecutive(date(2026, 2, 27), date(2026, 2, 28))
     assert is_consecutive(date(2026, 2, 28), date(2026, 3, 1))
-    # 故意写错的一条：中间空了一天，不该算连续
-    assert is_consecutive(date(2026, 2, 27), date(2026, 3, 1))
 
 
 def test_零点整归后一天():

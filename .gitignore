@@ -6,3 +6,6 @@ data.db
 .DS_Store
 .pytest_cache/
 .ruff_cache/
+
+# 生成的快照，不入库
+项目快照.html
