@@ -1,0 +1,10 @@
+# 运行时依赖（人类维护，写意图）
+fastapi
+uvicorn[standard]
+jinja2
+python-multipart
+
+# 开发依赖
+ruff
+pytest
+httpx

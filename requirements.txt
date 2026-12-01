@@ -1,0 +1,8 @@
+# 由 requirements.in 生成（pip freeze 版），部署与 CI 用这个文件安装
+fastapi==0.121.2
+uvicorn==0.40.0
+jinja2==3.1.6
+python-multipart==0.0.20
+ruff==0.17.6
+pytest==9.2.0
+httpx==0.28.1
