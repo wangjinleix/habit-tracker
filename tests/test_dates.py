@@ -27,5 +27,4 @@ def test_二十三时五十九分归当天():
 def test_跨年连续不中断():
     """跨年：12/31 到 1/1 应算连续。"""
     assert is_consecutive(date(2026, 12, 31), date(2027, 1, 1))
-    # 演练用：中间隔了一天，不该算连续，这里故意断言为 True
-    assert is_consecutive(date(2026, 12, 31), date(2027, 1, 2))
+    assert not is_consecutive(date(2026, 12, 31), date(2027, 1, 2))
