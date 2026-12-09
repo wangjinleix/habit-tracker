@@ -22,3 +22,9 @@ def test_零点整归后一天():
 def test_二十三时五十九分归当天():
     """验收 5.5：23:59:59 归勾选发生的那一天。"""
     assert belongs_to(datetime(2026, 2, 28, 23, 59, 59, tzinfo=TZ)) == date(2026, 2, 28)
+
+
+def test_跨年连续不中断():
+    """跨年：12/31 到 1/1 应算连续。"""
+    assert is_consecutive(date(2026, 12, 31), date(2027, 1, 1))
+    assert not is_consecutive(date(2026, 12, 31), date(2027, 1, 2))
